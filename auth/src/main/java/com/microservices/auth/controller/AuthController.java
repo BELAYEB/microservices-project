@@ -3,7 +3,7 @@ package com.microservices.auth.controller;
 import com.microservices.auth.dto.AuthenticationRequest;
 import com.microservices.auth.dto.AuthenticationResponse;
 import com.microservices.auth.dto.RegistrationRequest;
-import com.microservices.auth.service.AuthService;
+import com.microservices.auth.service.IAuthService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
@@ -17,7 +17,7 @@ import org.springframework.web.bind.annotation.RestController;
 @RequiredArgsConstructor
 public class AuthController {
     
-    private final AuthService authService;
+    private final IAuthService authService;
     
     @PostMapping("/register")
     public ResponseEntity<AuthenticationResponse> register(@RequestBody RegistrationRequest request) {

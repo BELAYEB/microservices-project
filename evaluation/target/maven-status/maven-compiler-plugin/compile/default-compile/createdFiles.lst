@@ -1,0 +1,14 @@
+com\microservices\evaluation\dto\StudentReportCard$StudentReportCardBuilder.class
+com\microservices\evaluation\dto\GradeResponse.class
+com\microservices\evaluation\mapper\GradeMapper.class
+com\microservices\evaluation\repository\GradeRepository.class
+com\microservices\evaluation\EvaluationApplication.class
+com\microservices\evaluation\dto\GradeResponse$GradeResponseBuilder.class
+com\microservices\evaluation\service\IEvaluationService.class
+com\microservices\evaluation\controller\EvaluationController.class
+com\microservices\evaluation\dto\StudentReportCard.class
+com\microservices\evaluation\dto\GradeRequest$GradeRequestBuilder.class
+com\microservices\evaluation\dto\GradeRequest.class
+com\microservices\evaluation\service\impl\EvaluationServiceImpl.class
+com\microservices\evaluation\entity\Grade$GradeBuilder.class
+com\microservices\evaluation\entity\Grade.class

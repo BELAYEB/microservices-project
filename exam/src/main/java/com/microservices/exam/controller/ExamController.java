@@ -3,7 +3,7 @@ package com.microservices.exam.controller;
 import com.microservices.exam.dto.ExamRequest;
 import com.microservices.exam.dto.ExamResponse;
 import com.microservices.exam.entity.ExamStatus;
-import com.microservices.exam.service.ExamService;
+import com.microservices.exam.service.IExamService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
@@ -16,7 +16,7 @@ import java.util.List;
 @RequiredArgsConstructor
 public class ExamController {
 
-    private final ExamService service;
+    private final IExamService service;
 
     @PostMapping
     public ResponseEntity<ExamResponse> saveExam(@RequestBody ExamRequest request) {

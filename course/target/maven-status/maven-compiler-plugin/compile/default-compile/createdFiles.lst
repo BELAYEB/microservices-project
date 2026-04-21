@@ -1,6 +1,15 @@
+com\microservices\course\service\ICourseService.class
+com\microservices\course\config\WebConfig.class
+com\microservices\course\config\RoleInterceptor.class
+com\microservices\course\CourseApplication.class
+com\microservices\course\service\impl\CourseServiceImpl.class
+com\microservices\course\mapper\CourseMapper.class
 com\microservices\course\controller\CourseController.class
 com\microservices\course\repository\CourseRepository.class
 com\microservices\course\entity\Course$CourseBuilder.class
-com\microservices\course\CourseApplication.class
+com\microservices\course\dto\CourseRequest$CourseRequestBuilder.class
+com\microservices\course\dto\CourseRequest.class
+com\microservices\course\dto\CourseResponse$CourseResponseBuilder.class
 com\microservices\course\entity\Course.class
-com\microservices\course\service\CourseService.class
+com\microservices\course\dto\CourseResponse.class
+com\microservices\course\exception\GlobalExceptionHandler.class

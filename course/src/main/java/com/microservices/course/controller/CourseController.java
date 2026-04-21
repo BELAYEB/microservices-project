@@ -2,7 +2,7 @@ package com.microservices.course.controller;
 
 import com.microservices.course.dto.CourseRequest;
 import com.microservices.course.dto.CourseResponse;
-import com.microservices.course.service.CourseService;
+import com.microservices.course.service.ICourseService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
@@ -15,7 +15,7 @@ import java.util.List;
 @RequiredArgsConstructor
 public class CourseController {
 
-    private final CourseService service;
+    private final ICourseService service;
 
     @PostMapping
     public ResponseEntity<CourseResponse> saveCourse(@RequestBody CourseRequest request) {

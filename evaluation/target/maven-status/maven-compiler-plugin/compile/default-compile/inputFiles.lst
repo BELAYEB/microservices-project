@@ -1,0 +1,10 @@
+C:\Users\MahmoudBELAYEB\Documents\SpringBoot Projects\microservices-project\evaluation\src\main\java\com\microservices\evaluation\controller\EvaluationController.java
+C:\Users\MahmoudBELAYEB\Documents\SpringBoot Projects\microservices-project\evaluation\src\main\java\com\microservices\evaluation\dto\GradeRequest.java
+C:\Users\MahmoudBELAYEB\Documents\SpringBoot Projects\microservices-project\evaluation\src\main\java\com\microservices\evaluation\dto\GradeResponse.java
+C:\Users\MahmoudBELAYEB\Documents\SpringBoot Projects\microservices-project\evaluation\src\main\java\com\microservices\evaluation\dto\StudentReportCard.java
+C:\Users\MahmoudBELAYEB\Documents\SpringBoot Projects\microservices-project\evaluation\src\main\java\com\microservices\evaluation\entity\Grade.java
+C:\Users\MahmoudBELAYEB\Documents\SpringBoot Projects\microservices-project\evaluation\src\main\java\com\microservices\evaluation\EvaluationApplication.java
+C:\Users\MahmoudBELAYEB\Documents\SpringBoot Projects\microservices-project\evaluation\src\main\java\com\microservices\evaluation\mapper\GradeMapper.java
+C:\Users\MahmoudBELAYEB\Documents\SpringBoot Projects\microservices-project\evaluation\src\main\java\com\microservices\evaluation\repository\GradeRepository.java
+C:\Users\MahmoudBELAYEB\Documents\SpringBoot Projects\microservices-project\evaluation\src\main\java\com\microservices\evaluation\service\IEvaluationService.java
+C:\Users\MahmoudBELAYEB\Documents\SpringBoot Projects\microservices-project\evaluation\src\main\java\com\microservices\evaluation\service\impl\EvaluationServiceImpl.java
