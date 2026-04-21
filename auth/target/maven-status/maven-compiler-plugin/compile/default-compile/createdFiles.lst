@@ -1,0 +1,17 @@
+com\microservices\auth\dto\AuthenticationResponse$AuthenticationResponseBuilder.class
+com\microservices\auth\security\CustomUserDetailsService.class
+com\microservices\auth\security\JwtAuthenticationFilter.class
+com\microservices\auth\config\SecurityConfig.class
+com\microservices\auth\dto\AuthenticationResponse.class
+com\microservices\auth\dto\AuthenticationRequest$AuthenticationRequestBuilder.class
+com\microservices\auth\AuthApplication.class
+com\microservices\auth\dto\RegistrationRequest$RegistrationRequestBuilder.class
+com\microservices\auth\repository\UserRepository.class
+com\microservices\auth\service\JwtService.class
+com\microservices\auth\controller\AuthController.class
+com\microservices\auth\entity\User.class
+com\microservices\auth\service\AuthService.class
+com\microservices\auth\dto\RegistrationRequest.class
+com\microservices\auth\entity\Role.class
+com\microservices\auth\entity\User$UserBuilder.class
+com\microservices\auth\dto\AuthenticationRequest.class

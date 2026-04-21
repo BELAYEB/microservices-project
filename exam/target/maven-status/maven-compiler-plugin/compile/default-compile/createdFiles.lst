@@ -1,0 +1,8 @@
+com\microservices\exam\entity\Exam$ExamBuilder.class
+com\microservices\exam\controller\ExamController.class
+com\microservices\exam\entity\Exam.class
+com\microservices\exam\ExamApplication.class
+com\microservices\exam\repository\ExamRepository.class
+com\microservices\exam\entity\ExamType.class
+com\microservices\exam\entity\ExamStatus.class
+com\microservices\exam\service\ExamService.class

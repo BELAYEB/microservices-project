@@ -1,0 +1,13 @@
+C:\Users\MahmoudBELAYEB\Documents\SpringBoot Projects\microservices-project\auth\src\main\java\com\microservices\auth\AuthApplication.java
+C:\Users\MahmoudBELAYEB\Documents\SpringBoot Projects\microservices-project\auth\src\main\java\com\microservices\auth\config\SecurityConfig.java
+C:\Users\MahmoudBELAYEB\Documents\SpringBoot Projects\microservices-project\auth\src\main\java\com\microservices\auth\controller\AuthController.java
+C:\Users\MahmoudBELAYEB\Documents\SpringBoot Projects\microservices-project\auth\src\main\java\com\microservices\auth\dto\AuthenticationRequest.java
+C:\Users\MahmoudBELAYEB\Documents\SpringBoot Projects\microservices-project\auth\src\main\java\com\microservices\auth\dto\AuthenticationResponse.java
+C:\Users\MahmoudBELAYEB\Documents\SpringBoot Projects\microservices-project\auth\src\main\java\com\microservices\auth\dto\RegistrationRequest.java
+C:\Users\MahmoudBELAYEB\Documents\SpringBoot Projects\microservices-project\auth\src\main\java\com\microservices\auth\entity\Role.java
+C:\Users\MahmoudBELAYEB\Documents\SpringBoot Projects\microservices-project\auth\src\main\java\com\microservices\auth\entity\User.java
+C:\Users\MahmoudBELAYEB\Documents\SpringBoot Projects\microservices-project\auth\src\main\java\com\microservices\auth\repository\UserRepository.java
+C:\Users\MahmoudBELAYEB\Documents\SpringBoot Projects\microservices-project\auth\src\main\java\com\microservices\auth\security\CustomUserDetailsService.java
+C:\Users\MahmoudBELAYEB\Documents\SpringBoot Projects\microservices-project\auth\src\main\java\com\microservices\auth\security\JwtAuthenticationFilter.java
+C:\Users\MahmoudBELAYEB\Documents\SpringBoot Projects\microservices-project\auth\src\main\java\com\microservices\auth\service\AuthService.java
+C:\Users\MahmoudBELAYEB\Documents\SpringBoot Projects\microservices-project\auth\src\main\java\com\microservices\auth\service\JwtService.java

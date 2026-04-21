@@ -1,0 +1,6 @@
+com\microservices\course\controller\CourseController.class
+com\microservices\course\repository\CourseRepository.class
+com\microservices\course\entity\Course$CourseBuilder.class
+com\microservices\course\CourseApplication.class
+com\microservices\course\entity\Course.class
+com\microservices\course\service\CourseService.class
