@@ -4,6 +4,7 @@ import com.microservices.auth.dto.AuthenticationRequest;
 import com.microservices.auth.dto.AuthenticationResponse;
 import com.microservices.auth.dto.RegistrationRequest;
 import com.microservices.auth.service.IAuthService;
+import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
@@ -20,12 +21,12 @@ public class AuthController {
     private final IAuthService authService;
     
     @PostMapping("/register")
-    public ResponseEntity<AuthenticationResponse> register(@RequestBody RegistrationRequest request) {
+    public ResponseEntity<AuthenticationResponse> register(@RequestBody @Valid RegistrationRequest request) {
         return ResponseEntity.status(HttpStatus.CREATED).body(authService.register(request));
     }
     
     @PostMapping("/login")
-    public ResponseEntity<AuthenticationResponse> authenticate(@RequestBody AuthenticationRequest request) {
+    public ResponseEntity<AuthenticationResponse> authenticate(@RequestBody @Valid AuthenticationRequest request) {
         return ResponseEntity.ok(authService.authenticate(request));
     }
 }

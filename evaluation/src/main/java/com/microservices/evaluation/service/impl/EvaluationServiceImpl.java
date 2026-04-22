@@ -1,5 +1,6 @@
 package com.microservices.evaluation.service.impl;
 
+import com.microservices.evaluation.client.StudentClient;
 import com.microservices.evaluation.dto.GradeRequest;
 import com.microservices.evaluation.dto.GradeResponse;
 import com.microservices.evaluation.dto.StudentReportCard;
@@ -20,6 +21,7 @@ public class EvaluationServiceImpl implements IEvaluationService {
 
     private final GradeRepository repository;
     private final GradeMapper mapper;
+    private final StudentClient studentClient;
 
     @Override
     public GradeResponse saveGrade(GradeRequest request) {
@@ -70,11 +72,14 @@ public class EvaluationServiceImpl implements IEvaluationService {
 
     @Override
     public StudentReportCard generateStudentReportCard(Integer studentId) {
+        var student = studentClient.findStudentById(studentId);
+        var studentName = student.getFirstname() + " " + student.getLastname();
         var grades = repository.findByStudentId(studentId);
 
         if (grades.isEmpty()) {
             return StudentReportCard.builder()
                     .studentId(studentId)
+                    .studentName(studentName)
                     .grades(List.of())
                     .gpa(0.0)
                     .overallGrade("N/A")
@@ -95,6 +100,7 @@ public class EvaluationServiceImpl implements IEvaluationService {
 
         return StudentReportCard.builder()
                 .studentId(studentId)
+                .studentName(studentName)
                 .grades(gradeResponses)
                 .gpa(gpa)
                 .overallGrade(overallGrade)

@@ -4,6 +4,7 @@ import com.microservices.evaluation.dto.GradeRequest;
 import com.microservices.evaluation.dto.GradeResponse;
 import com.microservices.evaluation.dto.StudentReportCard;
 import com.microservices.evaluation.service.IEvaluationService;
+import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
@@ -18,7 +19,7 @@ public class EvaluationController {
     private final IEvaluationService service;
 
     @PostMapping
-    public ResponseEntity<GradeResponse> saveGrade(@RequestBody GradeRequest request) {
+    public ResponseEntity<GradeResponse> saveGrade(@RequestBody @Valid GradeRequest request) {
         return ResponseEntity.status(HttpStatus.CREATED).body(service.saveGrade(request));
     }
 
@@ -53,7 +54,7 @@ public class EvaluationController {
     }
 
     @PutMapping("/{grade-id}")
-    public ResponseEntity<GradeResponse> updateGrade(@PathVariable("grade-id") Integer gradeId, @RequestBody GradeRequest request) {
+    public ResponseEntity<GradeResponse> updateGrade(@PathVariable("grade-id") Integer gradeId, @RequestBody @Valid GradeRequest request) {
         return ResponseEntity.ok(service.updateGrade(gradeId, request));
     }
 

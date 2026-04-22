@@ -7,7 +7,7 @@ import org.springframework.web.bind.annotation.PathVariable;
 
 import java.util.List;
 
-@FeignClient(name = "student-service", url = "${application.config.students-url}")
+@FeignClient(name = "students")
 public interface StudentClient {
 
     @GetMapping("/api/v1/students/school/{school-id}")

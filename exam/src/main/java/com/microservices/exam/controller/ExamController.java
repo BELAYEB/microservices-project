@@ -4,6 +4,7 @@ import com.microservices.exam.dto.ExamRequest;
 import com.microservices.exam.dto.ExamResponse;
 import com.microservices.exam.entity.ExamStatus;
 import com.microservices.exam.service.IExamService;
+import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
@@ -19,7 +20,7 @@ public class ExamController {
     private final IExamService service;
 
     @PostMapping
-    public ResponseEntity<ExamResponse> saveExam(@RequestBody ExamRequest request) {
+    public ResponseEntity<ExamResponse> saveExam(@RequestBody @Valid ExamRequest request) {
         return ResponseEntity.status(HttpStatus.CREATED).body(service.saveExam(request));
     }
 
@@ -56,7 +57,7 @@ public class ExamController {
     }
 
     @PutMapping("/{exam-id}")
-    public ResponseEntity<ExamResponse> updateExam(@PathVariable("exam-id") Integer examId, @RequestBody ExamRequest request) {
+    public ResponseEntity<ExamResponse> updateExam(@PathVariable("exam-id") Integer examId, @RequestBody @Valid ExamRequest request) {
         return ResponseEntity.ok(service.updateExam(examId, request));
     }
 

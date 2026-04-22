@@ -3,6 +3,7 @@ package com.microservices.student.controller;
 import com.microservices.student.dto.StudentRequest;
 import com.microservices.student.dto.StudentResponse;
 import com.microservices.student.service.IStudentService;
+import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
@@ -17,7 +18,7 @@ public class StudentController{
     private final IStudentService service;
 
     @PostMapping
-    public ResponseEntity<StudentResponse> save(@RequestBody StudentRequest request){
+    public ResponseEntity<StudentResponse> save(@RequestBody @Valid StudentRequest request){
         return ResponseEntity.status(HttpStatus.CREATED).body(service.saveStudent(request));
     }
 
@@ -37,7 +38,7 @@ public class StudentController{
     }
 
     @PutMapping("/{student-id}")
-    public ResponseEntity<StudentResponse> update(@PathVariable("student-id") Integer studentId, @RequestBody StudentRequest request){
+    public ResponseEntity<StudentResponse> update(@PathVariable("student-id") Integer studentId, @RequestBody @Valid StudentRequest request){
         return ResponseEntity.ok(service.updateStudent(studentId, request));
     }
 

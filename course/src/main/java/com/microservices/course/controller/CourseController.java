@@ -3,6 +3,7 @@ package com.microservices.course.controller;
 import com.microservices.course.dto.CourseRequest;
 import com.microservices.course.dto.CourseResponse;
 import com.microservices.course.service.ICourseService;
+import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
@@ -18,7 +19,7 @@ public class CourseController {
     private final ICourseService service;
 
     @PostMapping
-    public ResponseEntity<CourseResponse> saveCourse(@RequestBody CourseRequest request) {
+    public ResponseEntity<CourseResponse> saveCourse(@RequestBody @Valid CourseRequest request) {
         return ResponseEntity.status(HttpStatus.CREATED).body(service.saveCourse(request));
     }
 
@@ -38,7 +39,7 @@ public class CourseController {
     }
 
     @PutMapping("/{course-id}")
-    public ResponseEntity<CourseResponse> updateCourse(@PathVariable("course-id") Integer courseId, @RequestBody CourseRequest request) {
+    public ResponseEntity<CourseResponse> updateCourse(@PathVariable("course-id") Integer courseId, @RequestBody @Valid CourseRequest request) {
         return ResponseEntity.ok(service.updateCourse(courseId, request));
     }
 

@@ -38,7 +38,7 @@ spring:
         - id: evaluations
           uri: lb://evaluation-service
           predicates:
-            - Path=/api/v1/grades/**
+            - Path=/api/v1/evaluations/**
 
 eureka:
   client:

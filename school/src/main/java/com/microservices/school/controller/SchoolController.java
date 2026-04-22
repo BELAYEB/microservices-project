@@ -4,6 +4,7 @@ import com.microservices.school.dto.FullSchoolResponse;
 import com.microservices.school.dto.SchoolRequest;
 import com.microservices.school.dto.SchoolResponse;
 import com.microservices.school.service.ISchoolService;
+import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
@@ -18,7 +19,7 @@ public class SchoolController{
     private final ISchoolService service;
 
     @PostMapping
-    public ResponseEntity<SchoolResponse> save(@RequestBody SchoolRequest request){
+    public ResponseEntity<SchoolResponse> save(@RequestBody @Valid SchoolRequest request){
         return ResponseEntity.status(HttpStatus.CREATED).body(service.saveSchool(request));
     }
 
@@ -38,7 +39,7 @@ public class SchoolController{
     }
 
     @PutMapping("/{school-id}")
-    public ResponseEntity<SchoolResponse> update(@PathVariable("school-id") Integer schoolId, @RequestBody SchoolRequest request){
+    public ResponseEntity<SchoolResponse> update(@PathVariable("school-id") Integer schoolId, @RequestBody @Valid SchoolRequest request){
         return ResponseEntity.ok(service.updateSchool(schoolId, request));
     }
 
